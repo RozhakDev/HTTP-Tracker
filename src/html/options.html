@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="utf-8" />
+    <title>HTTP Tracker Options</title>
+    <link rel="stylesheet" type="text/css" href="/src/css/styles.css" />
+</head>
+
+<body>
+    <div id="persist_options">
+        <div class="options-group">
+            <label>Open addon window in (change takes effect on restart of addon window)</label>
+            <div>
+                <label>
+                    <input type="radio" name="uipage" value="true" id="tab"> Tab
+                </label>
+                <label>
+                    <input type="radio" name="uipage" value="false" id="popup"> Popup
+                </label>
+            </div>
+        </div>
+
+        <div class="options-group">
+            <label for="default_include_patterns">Include URL patterns (comma-separated)</label>
+            <textarea id="default_include_patterns"></textarea>
+        </div>
+
+        <div class="options-group">
+            <label for="default_exclude_patterns">Exclude URL patterns (comma-separated)</label>
+            <textarea id="default_exclude_patterns"></textarea>
+        </div>
+
+        <div class="options-group">
+            <label for="default_mask_patterns">Mask patterns (comma-separated)</label>
+            <textarea id="default_mask_patterns"></textarea>
+        </div>
+    </div>
+    <script type="text/javascript" src="/src/js/httpTrackerConstants.js"></script>
+    <script type="text/javascript" src="/src/js/httpTrackerUtils.js"></script>
+    <script type="text/javascript" src="/src/js/httpTrackerOptions.js"></script>
+</body>
+
+</html>
