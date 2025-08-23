@@ -43,7 +43,7 @@ Jika Anda ingin menginstal versi pengembangan dari repositori ini:
 1. **Clone atau Unduh Repositori**:
    
    ```bash
-   git clone https://github.com/RozhakDev/HTTP-Tracker.git
+   git clone https://github.com/RozhakLabs/HTTP-Tracker.git
    ```
    
    Atau unduh sebagai file ZIP dan ekstrak.
